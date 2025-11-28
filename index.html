@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Graphic Designer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="dark-mode">
+    <!-- Animated Background Particles -->
+    <div class="particles" id="particles"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-text">PORTFOLIO</span>
+                <span class="logo-dot">.</span>
+            </div>
+
+            <div class="nav-links">
+                <a href="#home" class="nav-link active">Asosiy</a>
+                <a href="#about" class="nav-link">Men haqimda</a>
+                <a href="#works" class="nav-link">Loyihalar</a>
+                <a href="#services" class="nav-link">Xizmatlar</a>
+                <a href="#contact" class="nav-link">Aloqa</a>
+            </div>
+
+            <div class="nav-actions">
+                <button id="themeToggle" class="theme-btn">
+                    <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                        <circle cx="12" cy="12" r="5" />
+                        <line x1="12" y1="1" x2="12" y2="3" />
+                        <line x1="12" y1="21" x2="12" y2="23" />
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+                        <line x1="1" y1="12" x2="3" y2="12" />
+                        <line x1="21" y1="12" x2="23" y2="12" />
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+                    </svg>
+                    <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+                    </svg>
+                </button>
+                <button class="menu-btn" id="menuBtn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge-dot"></span>
+                    Frilanser uchun mavjud
+                </div>
+                <h1 class="hero-title">
+                    <span class="title-line">
+                        <span class="word">Grafik</span>
+                        <span class="word">Dizayner</span>
+                    </span>
+                    <span class="title-line">
+                        <span class="word gradient-text">Davronbek</span>
+                    </span>
+                </h1>
+                <p class="hero-desc">
+                    Gʻoyalarni jonlantirib, ularni ta’sirli vizual hikoyalarga aylantiramiz. Brend identifikatsiyasi,
+                    dizayn va zamonaviy raqamli tajribalarda o‘ziga xos yechimlar yaratamiz.
+                </p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary"
+                        onclick="document.getElementById('works').scrollIntoView({behavior: 'smooth'})">
+                        <span>Loyihalar</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <line x1="5" y1="12" x2="19" y2="12" />
+                            <polyline points="12 5 19 12 12 19" />
+                        </svg>
+                    </button>
+                    <button class="btn btn-secondary"
+                        onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">
+                        Bog'lanish
+                    </button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <div class="stat-number">100+</div>
+                        <div class="stat-label">Tugallangan loyihalar</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">30+</div>
+                        <div class="stat-label">Xursand mijozlar</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">2+</div>
+                        <div class="stat-label">Yillik tajriba</div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="image-card card-1"></div>
+                <div class="image-card card-2"></div>
+                <div class="image-card card-3"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Men kimman?</span>
+                <h2 class="section-title">Men haqimda</h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-content">
+                    <p class="about-text">
+                        Men — Davron Abdusamiyev, Fargʻonalik grafik dizaynerman. Har bir loyiha orqali gʻoyalarni nafis
+                        shaklga keltirib, ularni his etiladigan sanʼat asariga aylantiraman. Minimalizm, estetik
+                        uygʻunlik va aniqlik — mening ish uslubim.
+                    </p>
+                    <div class="about-features">
+                        <div class="feature">
+                            <div class="feature-icon">🎨</div>
+                            <div class="feature-text">
+                                <h4>Kreativ fikrlash</h4>
+                                <p>Brendingizga moslashtirilgan noyob tushunchalar</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">⚡</div>
+                            <div class="feature-text">
+                                <h4>Tez va sifatli</h4>
+                                <p>Belgilangan muddatlarda sifatli ish</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">💎</div>
+                            <div class="feature-text">
+                                <h4>Premium sifat</h4>
+                                <p>Har bir kichik detalga e'tibor</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skills-container">
+                    <div class="skill">
+                        <div class="skill-info">
+                            <span class="skill-name">Adobe Photoshop</span>
+                            <span class="skill-percent">90%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="--percent: 95%"></div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <div class="skill-info">
+                            <span class="skill-name">Adobe Illustrator</span>
+                            <span class="skill-percent">90%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="--percent: 92%"></div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <div class="skill-info">
+                            <span class="skill-name">Corel Draw</span>
+                            <span class="skill-percent">70%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="--percent: 88%"></div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <div class="skill-info">
+                            <span class="skill-name">InDesign</span>
+                            <span class="skill-percent">80%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="--percent: 90%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Works Section -->
+    <section id="works" class="works">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Mening portfolioyim</span>
+                <h2 class="section-title">Mening loyihalarim</h2>
+            </div>
+            <div class="works-filter">
+                <button class="filter-btn active" data-filter="all">Barchasi</button>
+                <button class="filter-btn" data-filter="branding">Brending</button>
+                <button class="filter-btn" data-filter="print">Print</button>
+                <button class="filter-btn" data-filter="digital">Digital</button>
+                <button class="filter-btn" data-filter="motion">Motion</button>
+            </div>
+            <div class="works-grid">
+                <div class="work-item" data-category="branding">
+                    <div class="work-image"></div>
+                    <div class="work-overlay">
+                        <div class="work-content">
+                            <span class="work-category">Branding</span>
+                            <h3 class="work-title">Modern Brand Identity</h3>
+                            <p class="work-desc">Complete brand identity for tech startup</p>
+                            <button class="work-btn">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                    <line x1="7" y1="17" x2="17" y2="7" />
+                                    <polyline points="7 7 17 7 17 17" />
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="work-item" data-category="print">
+                    <div class="work-image"></div>
+                    <div class="work-overlay">
+                        <div class="work-content">
+                            <span class="work-category">Print Design</span>
+                            <h3 class="work-title">Magazine Layout</h3>
+                            <p class="work-desc">Editorial design for fashion magazine</p>
+                            <button class="work-btn">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                    <line x1="7" y1="17" x2="17" y2="7" />
+                                    <polyline points="7 7 17 7 17 17" />
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="work-item" data-category="digital">
+                    <div class="work-image"></div>
+                    <div class="work-overlay">
+                        <div class="work-content">
+                            <span class="work-category">Digital</span>
+                            <h3 class="work-title">UI/UX Design</h3>
+                            <p class="work-desc">Mobile app interface design</p>
+                            <button class="work-btn">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                    <line x1="7" y1="17" x2="17" y2="7" />
+                                    <polyline points="7 7 17 7 17 17" />
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="work-item" data-category="branding">
+                    <div class="work-image"></div>
+                    <div class="work-overlay">
+                        <div class="work-content">
+                            <span class="work-category">Branding</span>
+                            <h3 class="work-title">Packaging Design</h3>
+                            <p class="work-desc">Premium product packaging</p>
+                            <button class="work-btn">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                    <line x1="7" y1="17" x2="17" y2="7" />
+                                    <polyline points="7 7 17 7 17 17" />
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="work-item" data-category="motion">
+                    <div class="work-image"></div>
+                    <div class="work-overlay">
+                        <div class="work-content">
+                            <span class="work-category">Motion</span>
+                            <h3 class="work-title">Motion Graphics</h3>
+                            <p class="work-desc">Animated explainer video</p>
+                            <button class="work-btn">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                    <line x1="7" y1="17" x2="17" y2="7" />
+                                    <polyline points="7 7 17 7 17 17" />
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="work-item" data-category="print">
+                    <div class="work-image"></div>
+                    <div class="work-overlay">
+                        <div class="work-content">
+                            <span class="work-category">Print</span>
+                            <h3 class="work-title">Poster Series</h3>
+                            <p class="work-desc">Event poster collection</p>
+                            <button class="work-btn">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                    <line x1="7" y1="17" x2="17" y2="7" />
+                                    <polyline points="7 7 17 7 17 17" />
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">What I Offer</span>
+                <h2 class="section-title">My Services</h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <rect x="2" y="3" width="20" height="14" rx="2" />
+                            <line x1="8" y1="21" x2="16" y2="21" />
+                            <line x1="12" y1="17" x2="12" y2="21" />
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Brand Identity</h3>
+                    <p class="service-desc">Creating memorable brand identities that resonate with your target audience
+                        and stand out in the market.</p>
+                    <ul class="service-list">
+                        <li>Logo Design</li>
+                        <li>Brand Guidelines</li>
+                        <li>Visual Identity</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                            <polyline points="14 2 14 8 20 8" />
+                            <line x1="12" y1="18" x2="12" y2="12" />
+                            <line x1="9" y1="15" x2="15" y2="15" />
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Print Design</h3>
+                    <p class="service-desc">Professional print materials that make a lasting impression, from business
+                        cards to large format posters.</p>
+                    <ul class="service-list">
+                        <li>Brochures & Flyers</li>
+                        <li>Packaging Design</li>
+                        <li>Editorial Design</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <rect x="2" y="7" width="20" height="14" rx="2" />
+                            <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Digital Design</h3>
+                    <p class="service-desc">Modern digital experiences with intuitive interfaces and engaging visual
+                        elements for web and mobile.</p>
+                    <ul class="service-list">
+                        <li>UI/UX Design</li>
+                        <li>Web Graphics</li>
+                        <li>Social Media</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="section-header">
+                        <span class="section-label">Get In Touch</span>
+                        <h2 class="section-title">Let's Work<br>Together</h2>
+                    </div>
+                    <p class="contact-text">
+                        Have a project in mind? I'd love to hear about it. Drop me a message and let's create something
+                        amazing together.
+                    </p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                    <path
+                                        d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                                    <polyline points="22,6 12,13 2,6" />
+                                </svg>
+                            </div>
+                            <div>
+                                <div class="contact-label">Email</div>
+                                <div class="contact-value">designer@email.com</div>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                    <path
+                                        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                                </svg>
+                            </div>
+                            <div>
+                                <div class="contact-label">Phone</div>
+                                <div class="contact-value">+998 90 123 45 67</div>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                                    <circle cx="12" cy="10" r="3" />
+                                </svg>
+                            </div>
+                            <div>
+                                <div class="contact-label">Location</div>
+                                <div class="contact-value">Tashkent, Uzbekistan</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" class="form-input" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" class="form-input" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" class="form-input" placeholder="Subject" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea class="form-input" rows="5" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary full-width">
+                        <span>Send Message</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <line x1="22" y1="2" x2="11" y2="13" />
+                            <polygon points="22 2 15 22 11 13 2 9 22 2" />
+                        </svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-text">CREATIVE</span>
+                    <span class="logo-dot">.</span>
+                </div>
+                <div class="footer-social">
+                    <a href="#" class="social-link">Instagram</a>
+                    <a href="#" class="social-link">Behance</a>
+                    <a href="#" class="social-link">Dribbble</a>
+                    <a href="#" class="social-link">LinkedIn</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2024 All rights reserved</p>
+            </div>
+        </div>
+    </footer>
+</body>
+<script src="./app.js"></script>
+
+</html>
